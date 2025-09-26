@@ -52,6 +52,10 @@ app.post("/blog",onlyAdmin,(req,res)=> {
     const data = req.body;
    res.json({status: true,msg: "new blog added", data:data})
 })
+app.delete("/blog",onlyAdmin,(req,res)=> {
+    const data = req.body;
+   res.json({status: true,msg: " blog deleted", data:data})
+})
 
 
 //! handle invalid routes
